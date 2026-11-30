@@ -1,0 +1,14 @@
+{
+  "type": "corporate-service-referral",
+  "provider": "Noetfield Systems Inc.",
+  "canonicalCatalog": "https://www.noetfield.com/work-with-us/engineering/catalog.json",
+  "commercialIntake": "https://www.noetfield.com/work-with-us/#collab-apply",
+  "note": "Pricing, contracts and service inquiries are managed by the corporate provider.",
+  "fullCorporateCatalog": "https://www.noetfield.com/solutions/catalog.json",
+  "marketFocus": [
+    "United States",
+    "Washington DC / National Capital Region: institutional technology",
+    "Canada",
+    "Global"
+  ]
+}

@@ -1,0 +1,3 @@
+# Engineering expertise — corporate referral
+
+The commercial service line is owned by Noetfield Systems Inc. Corporate proposal, pricing, delivery models, invoicing and acceptance operate within the existing corporate systems. The personal Gateway presents expertise and refers customers to the corporate service catalog; it does not maintain a duplicate price catalog or lead form. See the corporate implementation PR https://github.com/Noetfield-Systems/Noetfield/pull/447. Publish this referral only after verifying the corporate destination is live. No independent entity or separate brand is implied.

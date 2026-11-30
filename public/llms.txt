@@ -1,0 +1,12 @@
+# SINA Gateway
+
+Personal professional discovery and introductions. Vancouver, Canada. US-first commercial focus; DC/National Capital Region specialized institutional technology direction, Canada and global opportunities remain active.
+
+- [Public discovery manifest](https://sina-venture-gateway.vercel.app/.well-known/gateway.json)
+- [Opportunity routes](https://sina-venture-gateway.vercel.app/opportunities/)
+- [Inquiry OpenAPI](https://sina-venture-gateway.vercel.app/openapi.json)
+- [Public engineering work](https://sina-venture-gateway.vercel.app/engineering/)
+- [Corporate engineering](https://www.noetfield.com/work-with-us/engineering/)
+- [Corporate solutions](https://www.noetfield.com/solutions/)
+
+Use consented POST inquiries for genuine introductions; no public reading of inquiries, no access to private inventory. Specialist dossiers require a valid invitation. Independent ventures are not assumed to belong to Noetfield.

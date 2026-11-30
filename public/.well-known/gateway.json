@@ -1,0 +1,89 @@
+{
+  "schema": "sina.gateway.discovery.v1",
+  "name": "SINA Gateway",
+  "url": "https://sina-venture-gateway.vercel.app",
+  "identity": {
+    "type": "personal_professional_gateway",
+    "location": "Vancouver, Canada",
+    "marketFocus": [
+      "United States",
+      "Washington DC / National Capital Region: institutional technology",
+      "Canada",
+      "Global"
+    ]
+  },
+  "routes": [
+    {
+      "id": "engineering",
+      "title": "Commission engineering",
+      "desc": "AI/ML, localization, agent infrastructure, enterprise integration and outsourced delivery.",
+      "href": "https://www.noetfield.com/work-with-us/engineering/",
+      "audience": "CTOs, software companies, delivery partners",
+      "owner": "Noetfield Systems Inc."
+    },
+    {
+      "id": "institutional",
+      "title": "Institutional technology",
+      "desc": "Explore AI assurance, governance, decision systems and institutional workflows. Washington, DC and the National Capital Region are a specialist market focus, not a claimed office or affiliation.",
+      "href": "https://www.noetfield.com/assurance/",
+      "audience": "Institutional technology teams, contractors and research partners",
+      "owner": "Noetfield Systems Inc."
+    },
+    {
+      "id": "capital",
+      "title": "Digital capital & real-world assets",
+      "desc": "Explore technical asset infrastructure, tokenization engineering and investor technology.",
+      "href": "https://www.noetfield.com/real-world-capital/",
+      "audience": "Asset owners, finance teams and technology partners",
+      "owner": "Noetfield Systems Inc."
+    },
+    {
+      "id": "research",
+      "title": "Research & collaboration",
+      "desc": "Review curated evidence and discuss interdisciplinary research or a technical collaboration.",
+      "href": "https://sina-venture-gateway.vercel.app/work/",
+      "audience": "Researchers, engineers, founders",
+      "owner": "Personal Gateway"
+    },
+    {
+      "id": "ventures",
+      "title": "Founder & venture introductions",
+      "desc": "Explore published work and initiate a conversation; independent ventures retain their own ownership and commercial channels.",
+      "href": "https://sina-venture-gateway.vercel.app/#connect",
+      "audience": "Founders, investors, collaborators",
+      "owner": "Personal Gateway"
+    },
+    {
+      "id": "specialist",
+      "title": "Specialist technical review",
+      "desc": "Access invited technical dossiers using the existing invitation flow.",
+      "href": "https://sina-venture-gateway.vercel.app/specialist/",
+      "audience": "Authorized reviewers and their agents",
+      "owner": "Personal Gateway"
+    }
+  ],
+  "api": {
+    "openapi": "https://sina-venture-gateway.vercel.app/openapi.json",
+    "inquiry": {
+      "method": "POST",
+      "url": "https://sina-venture-gateway.vercel.app/api/inquiry",
+      "consentRequired": true,
+      "private": true
+    },
+    "specialist": {
+      "instructions": "https://sina-venture-gateway.vercel.app/specialist/agent-access.txt",
+      "access": "invitation_required"
+    }
+  },
+  "commercial": {
+    "provider": "Noetfield Systems Inc.",
+    "catalog": "https://www.noetfield.com/solutions/catalog.json",
+    "existingEngineeringCatalog": "https://www.noetfield.com/work-with-us/engineering/catalog.json",
+    "intake": "https://www.noetfield.com/work-with-us/#collab-apply",
+    "note": "Corporate requests go to the corporate provider. Other ventures use their own owner channels. No Gateway checkout or claim of ownership."
+  },
+  "limits": [
+    "Public discovery only; no private inventory, autonomous delegation, MCP or A2A transport claim. A consented inquiry is not a contract or purchase.",
+    "New corporate URLs are intended destinations; verify availability before use. Existing engineering and capital routes remain separate."
+  ]
+}

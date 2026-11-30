@@ -1,0 +1,115 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SINA Gateway public inquiry",
+    "version": "1.0.0",
+    "description": "Consented introduction intake only. No purchases, autonomous permissions or public inquiry reads."
+  },
+  "servers": [
+    {
+      "url": "https://sina-venture-gateway.vercel.app"
+    }
+  ],
+  "paths": {
+    "/api/inquiry": {
+      "post": {
+        "operationId": "submitInquiry",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "category",
+                  "name",
+                  "email",
+                  "message",
+                  "consent"
+                ],
+                "properties": {
+                  "category": {
+                    "type": "string",
+                    "enum": [
+                      "investment",
+                      "enterprise",
+                      "partnership",
+                      "development",
+                      "co-building",
+                      "introduction"
+                    ]
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120
+                  },
+                  "email": {
+                    "type": "string",
+                    "format": "email",
+                    "maxLength": 254
+                  },
+                  "organization": {
+                    "type": "string",
+                    "maxLength": 160
+                  },
+                  "message": {
+                    "type": "string",
+                    "minLength": 20,
+                    "maxLength": 2000
+                  },
+                  "consent": {
+                    "type": "string",
+                    "const": "on"
+                  },
+                  "website": {
+                    "type": "string",
+                    "const": ""
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Inquiry saved",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "id"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": [
+                        "string",
+                        "integer"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid inquiry"
+          },
+          "413": {
+            "description": "Request too large"
+          },
+          "415": {
+            "description": "JSON required"
+          },
+          "429": {
+            "description": "Rate limit"
+          },
+          "503": {
+            "description": "Unavailable or not saved"
+          }
+        }
+      }
+    }
+  }
+}
